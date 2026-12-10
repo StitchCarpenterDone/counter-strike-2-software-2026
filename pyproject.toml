@@ -1,0 +1,17 @@
+[project]
+name = "counter-strike-2-software-2026"
+version = "0.3.0"
+description = "Sample preset printer for Counter-Strike 2"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+counter-strike-2-software-2026 = "counter_strike_2_software_2026.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+# nuv6-366e
