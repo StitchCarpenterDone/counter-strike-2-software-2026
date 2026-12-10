@@ -1,0 +1,15 @@
+{
+  "build": "pbtp-79b40c",
+  "stack": [
+    "lua",
+    "php",
+    "typescript"
+  ],
+  "flags": {
+    "core": true,
+    "utils": true,
+    "misc": false
+  },
+  "revision": 922,
+  "rev": "h6wr-d435"
+}
