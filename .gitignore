@@ -1,0 +1,7 @@
+# pbtp-79b40c
+node_modules/
+Thumbs.db
+dist/
+.DS_Store
+*.tsbuildinfo
+# n83k-6121
